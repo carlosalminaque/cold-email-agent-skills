@@ -82,8 +82,6 @@ Valid: "Requested the review folder; granted; three new entries." Invalid: "I ca
 
 Logs and executor-facing instructions can use UTC. Sentences the person reads use their own timezone with the day. Before sending, scan the prose outside code blocks for a digit followed by Z, and for "UTC". Convert them.
 
-Valid: "The run stopped at 10:23 PM Eastern, Sunday." Invalid: "The run ended 02:23Z."
-
 ## Anything asked of the person is re-read first
 
 A "needs you" line costs the person attention, so it gets the strictest check.
@@ -95,6 +93,10 @@ A "needs you" line costs the person attention, so it gets the strictest check.
 - Only two things belong under "needs you": a decision that is gated (one the person said always needs their yes, such as sends, spend or deletion) and has no approval yet, and a step only the person can physically do. Test each candidate in order: is it gated, is it already approved, can an agent read or do it. Anything that is not gated, you decide yourself and log.
 
 Valid: "Last read 8:14 PM Sunday: the payment had failed. Has it been fixed since? I can't see that console." Invalid: "The card is still failing. Please fix it."
+
+## Ask the coming decisions together
+
+- For the active goal, walk its open parts and queued work to the goal date and list every step that will need the person's approval (sends, saves of outward-facing copy, imports, launch, spend). Ask every one of them in this turn, not one per reply as each job reaches its gate, and re-read pending questions before the person's day ends so nothing waits overnight. A gated step whose conditions a script can test gets an advance approval on those conditions ("start only if the readiness check passes"), not a request on the day. An approval that leads to an exact-text save is asked once with the exact text, never a choice now and a text approval later.
 
 ## Count fixes before queuing another
 
@@ -114,6 +116,4 @@ Valid: "Two clean reviews; both flag the missing rollback step, one flags a nami
 
 ## What not to do
 
-- Don't ask the person to paste the report or say which file it is in, unless every read path has failed and you have said so.
-- Don't answer from a report already in the chat. The executor has moved on since.
-- Don't stop at "it says done".
+Don't ask the person to paste the report or say which file it is in, unless every read path has failed and you have said so. Don't answer from a report already in the chat; the executor has moved on since. Don't stop at "it says done".

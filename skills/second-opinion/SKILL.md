@@ -37,6 +37,9 @@ A self-review step inside your own planning process is still useful, but it shar
    Require specifics: each finding names the exact section and says concretely what breaks or stays ambiguous.
    Valid: "Section 4 doesn't say what happens to a draft in progress if its category changes mid-edit." Invalid: "This might cause issues."
 
+   For plans that act outside the machine (sends, spend, live workflows, record writes, publishing), also give the reviewer your written safety properties for such actions, such as at most once after a crash, no action without approval, and a way to roll back. It reviews the plan against each property for every route the plan touches and assumes nothing is enforced unless a named test proves it. A route the plan uses that is not in the route list is a gap.
+   Valid: "No idempotency key before the send call, so a crash retry can send twice" listed under SHOWSTOPPERS. Invalid: a review that checks only the plan's own steps and never names a property.
+
 4. **For high-stakes plans, run two reviewers in parallel.** Anything touching money, an irreversible action, or several systems at once. Note where they agree and where they differ; agreement between independent reviews is a stronger signal than either alone.
    Valid: "Both reviewers flagged the missing retry limit; only one flagged naming." Invalid: Merging both lists without saying which findings overlap.
 
